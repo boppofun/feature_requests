@@ -6,3 +6,4 @@ Found a bug? [Report it](https://github.com/boppofun/feature_requests/issues/new
 
 You can search existing feature requests and bug reports in the [Issues](https://github.com/boppofun/feature_requests/issues) tab on GitHub.
 
+Need support with you Boppo. Visit [boppo.com/support](https::boppo.com/support) or email us at support@boppo.com.
